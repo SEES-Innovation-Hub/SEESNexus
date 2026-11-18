@@ -1,7 +1,6 @@
 __pycache__/
 *.pyc
 .venv/
-.env
 venv/
 *.db
 .pytest_cache/
@@ -12,5 +11,5 @@ backend/docker-compose.override.yml
 node_modules/
 dist/
 # Local env overrides (the committed templates are *.env.example).
-.env.*
 !.env.example
+config.bat
